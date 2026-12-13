@@ -103,3 +103,9 @@
   .prizes,.timeline,.rules,.partners,.contact,footer{padding-left:18px;padding-right:18px}
   .prize-row strong{font-size:11px}
 }
+
+.iphone-card-heading .iphone-product-image{display:block;flex:0 0 92px;width:92px;height:96px;margin-left:auto;object-fit:cover;object-position:center;border:1px solid #ffffff75;border-radius:3px}
+@media(max-width:720px){.iphone-card-heading .iphone-product-image{flex-basis:72px;width:72px;height:76px}}
+@media(max-width:380px){.iphone-card-heading .iphone-product-image{flex-basis:60px;width:60px;height:64px}}
+
+.iphone-card-heading .iphone-product-image{margin-left:0;object-fit:contain;background:#fff}
